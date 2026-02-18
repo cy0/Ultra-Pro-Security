@@ -3,7 +3,7 @@
 ULTRA-PROFESSIONAL SECURITY ASSESSMENT SUITE
 Enterprise-Grade Security Analyzer with Web & Windows Capabilities
 Version 4.0 - Professional Edition
-ENHANCED VERSION - Dynamic Dashboard + Network/Web Scanning + Compliance + Cleanup
+ENHANCED VERSION - Dynamic Dashboard + Network/Web Scanning + Compliance + Cleanup + PDF Reports
 """
 
 import os
@@ -49,7 +49,6 @@ from tabulate import tabulate
 # Try to import optional dependencies
 try:
     import nmap
-
     NMAP_AVAILABLE = True
 except ImportError:
     NMAP_AVAILABLE = False
@@ -57,7 +56,6 @@ except ImportError:
 
 try:
     import whois
-
     WHOIS_AVAILABLE = True
 except ImportError:
     WHOIS_AVAILABLE = False
@@ -66,11 +64,23 @@ except ImportError:
 try:
     import dns.resolver
     import dns.reversename
-
     DNS_AVAILABLE = True
 except ImportError:
     DNS_AVAILABLE = False
     print("Warning: dnspython not installed. DNS checks will be limited.")
+
+# PDF generation
+try:
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import letter, landscape
+    from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak
+    from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
+    from reportlab.lib.units import inch
+    from reportlab.pdfgen import canvas
+    REPORTLAB_AVAILABLE = True
+except ImportError:
+    REPORTLAB_AVAILABLE = False
+    print("Warning: reportlab not installed. PDF export will be unavailable.")
 
 
 # ==============================================
@@ -3037,6 +3047,7 @@ class DashboardSummary:
         self.setup_summary_cards()
         self.setup_charts_section()
         self.setup_bottom_section()
+        self.setup_vulnerability_details()  # MODIFIED: Added vulnerability details section
 
     def setup_summary_cards(self):
         """Setup summary cards row"""
@@ -3287,6 +3298,70 @@ class DashboardSummary:
                                    fg=self.colors.TEXT_PRIMARY)
             value_label.pack(side=tk.RIGHT)
 
+    # MODIFIED: New method to setup vulnerability details treeview
+    def setup_vulnerability_details(self):
+        """Setup vulnerability details section with treeview"""
+        details_frame = tk.Frame(self.main_frame, bg=self.colors.BACKGROUND)
+        details_frame.pack(fill=tk.BOTH, expand=True, pady=(0, 20))
+
+        details_title = tk.Label(details_frame, text="Vulnerability Details",
+                                 font=("Segoe UI", 14, "bold"),
+                                 bg=self.colors.BACKGROUND,
+                                 fg=self.colors.TEXT_PRIMARY)
+        details_title.pack(anchor=tk.NW, pady=(0, 15))
+
+        details_card = tk.Frame(details_frame, bg=self.colors.SURFACE,
+                                relief=tk.FLAT, highlightbackground=self.colors.DIVIDER,
+                                highlightthickness=1)
+        details_card.pack(fill=tk.BOTH, expand=True)
+
+        # Create treeview
+        style = ttk.Style()
+        style.configure("Vuln.Treeview",
+                        background=self.colors.SURFACE,
+                        foreground=self.colors.TEXT_PRIMARY,
+                        fieldbackground=self.colors.SURFACE,
+                        borderwidth=0,
+                        font=("Segoe UI", 9))
+
+        self.vuln_tree = ttk.Treeview(details_card, columns=("Severity", "Vulnerability", "Target", "Description"),
+                                      show="headings", style="Vuln.Treeview", height=8)
+
+        self.vuln_tree.heading("Severity", text="Severity")
+        self.vuln_tree.heading("Vulnerability", text="Vulnerability")
+        self.vuln_tree.heading("Target", text="Target")
+        self.vuln_tree.heading("Description", text="Description")
+
+        self.vuln_tree.column("Severity", width=80)
+        self.vuln_tree.column("Vulnerability", width=200)
+        self.vuln_tree.column("Target", width=150)
+        self.vuln_tree.column("Description", width=400)
+
+        scrollbar = ttk.Scrollbar(details_card, orient=tk.VERTICAL, command=self.vuln_tree.yview)
+        self.vuln_tree.configure(yscrollcommand=scrollbar.set)
+
+        self.vuln_tree.pack(side=tk.LEFT, fill=tk.BOTH, expand=True, padx=(10, 0), pady=10)
+        scrollbar.pack(side=tk.RIGHT, fill=tk.Y, pady=10)
+
+        # Bind double-click to show more details
+        self.vuln_tree.bind("<Double-1>", self.show_vuln_details)
+
+    # MODIFIED: Show vulnerability details in a messagebox
+    def show_vuln_details(self, event):
+        """Show detailed vulnerability information"""
+        selection = self.vuln_tree.selection()
+        if not selection:
+            return
+        item = self.vuln_tree.item(selection[0])
+        values = item['values']
+        if len(values) >= 4:
+            severity, name, target, desc = values
+            messagebox.showinfo("Vulnerability Details",
+                                f"Severity: {severity}\n"
+                                f"Vulnerability: {name}\n"
+                                f"Target: {target}\n"
+                                f"Description: {desc}")
+
     def quick_scan(self):
         """Quick scan action"""
         print("Quick scan initiated")
@@ -3303,6 +3378,7 @@ class DashboardSummary:
         """Update database action"""
         print("Update DB initiated")
 
+    # MODIFIED: Update summary for local scans, now updates vulnerability details
     def update_summary(self, scan_data: Dict):
         """Update dashboard with new scan results"""
         if "security_score" in scan_data:
@@ -3322,11 +3398,39 @@ class DashboardSummary:
                     self.update_card_subtitle(self.vuln_card, f"{critical_count} Critical")
                 else:
                     self.update_card_subtitle(self.vuln_card, f"{vuln_count} found")
+
+                # Update vulnerability details
+                vuln_list = []
+                for v in scan_data["vulnerabilities"]:
+                    vuln_list.append({
+                        "severity": v.get("severity", "Unknown"),
+                        "name": v.get("name", "Unknown"),
+                        "target": "Local System",
+                        "description": v.get("description", "No description")
+                    })
+                self.update_vulnerability_details(vuln_list)
             else:
                 self.update_card_subtitle(self.vuln_card, "No vulnerabilities")
+                self.update_vulnerability_details([])
 
+    # MODIFIED: New method to update vulnerability details treeview
+    def update_vulnerability_details(self, vuln_list):
+        """Update vulnerability details treeview with a list of vulnerabilities"""
+        # Clear existing items
+        for item in self.vuln_tree.get_children():
+            self.vuln_tree.delete(item)
+
+        # Add new items
+        for vuln in vuln_list:
+            severity = vuln.get("severity", "Unknown")
+            name = vuln.get("name", "Unknown")
+            target = vuln.get("target", "Unknown")
+            desc = vuln.get("description", "No description")
+            self.vuln_tree.insert("", tk.END, values=(severity, name, target, desc))
+
+    # MODIFIED: Enhanced network summary to update security score and vulnerability details
     def update_network_summary(self, network_scanner):
-        """Update dashboard with network scan statistics"""
+        """Update dashboard with network scan statistics and vulnerabilities"""
         if not network_scanner:
             return
 
@@ -3353,21 +3457,100 @@ class DashboardSummary:
 
         total_vulns = stats.get("total_vulnerabilities", 0)
         if total_vulns > 0:
-            current_vulns = self.get_card_value(self.vuln_card)
-            try:
-                current = int(current_vulns) if current_vulns != "-" else 0
-                new_total = current + total_vulns
-                color = self.colors.DANGER if new_total > 0 else self.colors.SUCCESS
-                self.update_card_value(self.vuln_card, str(new_total), color)
-                self.update_card_subtitle(self.vuln_card, f"Network: {total_vulns}")
-            except:
-                pass
+            # Update vulnerability card
+            color = self.colors.DANGER
+            self.update_card_value(self.vuln_card, str(total_vulns), color)
+            self.update_card_subtitle(self.vuln_card, f"Network: {total_vulns}")
+
+            # Collect all vulnerabilities from recent scans
+            all_vulns = []
+            for scan in stats.get("recent_scans", []):
+                target = scan.get("target", "Unknown")
+                for vuln in scan.get("vulnerabilities", []):
+                    all_vulns.append({
+                        "severity": vuln.get("severity", "Unknown"),
+                        "name": vuln.get("name", "Unknown"),
+                        "target": target,
+                        "description": vuln.get("description", "No description")
+                    })
+            self.update_vulnerability_details(all_vulns)
+
+            # Calculate network security score (simple: start at 100, subtract per severity)
+            score = 100
+            severity_weights = {"Critical": 20, "High": 10, "Medium": 5, "Low": 2}
+            for vuln in all_vulns:
+                sev = vuln["severity"]
+                score -= severity_weights.get(sev, 2)
+            score = max(0, score)
+            color = self.colors.SUCCESS if score >= 80 else self.colors.WARNING if score >= 60 else self.colors.DANGER
+            self.update_card_value(self.score_card, str(score), color)
+            self.update_card_subtitle(self.score_card, "Network Score")
+        else:
+            self.update_card_value(self.vuln_card, "0", self.colors.SUCCESS)
+            self.update_card_subtitle(self.vuln_card, "No vulnerabilities")
+            self.update_vulnerability_details([])
 
         recent_scans = stats.get("recent_scans", [])
         self.update_recent_scans_table(recent_scans)
 
         if total_vulns > 0:
             self.update_chart(recent_scans)
+
+    # MODIFIED: New method to update dashboard with web security results
+    def update_web_summary(self, results: Dict):
+        """Update dashboard with web security scan results"""
+        target = results.get('target', 'Unknown')
+        score = results['analysis'].get('overall_security_score', 0)
+
+        # Update security score card
+        color = self.colors.SUCCESS if score >= 80 else self.colors.WARNING if score >= 60 else self.colors.DANGER
+        self.update_card_value(self.score_card, str(score), color)
+        self.update_card_subtitle(self.score_card, f"Web Score for {target}")
+
+        # Extract vulnerabilities from web analysis
+        web_data = results['analysis'].get('web_analysis', {})
+        ssl_info = web_data.get('checks', {}).get('ssl_certificate', {})
+        vulns = ssl_info.get('vulnerabilities', [])
+
+        # Also include common web vulns
+        common_vulns = web_data.get('checks', {}).get('common_vulns', [])
+
+        all_vulns = []
+        for vuln in vulns:
+            if vuln.get('vulnerable'):
+                all_vulns.append({
+                    "severity": vuln.get('severity', 'Unknown').capitalize(),
+                    "name": vuln.get('name', 'Unknown'),
+                    "target": target,
+                    "description": vuln.get('description', '') + " " + vuln.get('details', {}).get('issue', '')
+                })
+        for vuln in common_vulns:
+            all_vulns.append({
+                "severity": vuln.get('severity', 'Unknown'),
+                "name": vuln.get('name', 'Unknown'),
+                "target": target,
+                "description": vuln.get('description', 'No description')
+            })
+
+        # Update vulnerability card
+        vuln_count = len(all_vulns)
+        color = self.colors.DANGER if vuln_count > 0 else self.colors.SUCCESS
+        self.update_card_value(self.vuln_card, str(vuln_count), color)
+        self.update_card_subtitle(self.vuln_card, f"Web: {vuln_count} found")
+
+        # Update vulnerability details
+        self.update_vulnerability_details(all_vulns)
+
+        # Update recent scans? We could add a dummy entry, but network scans are separate.
+        # For now, just update chart with these vulns
+        if vuln_count > 0:
+            # Create a temporary scan structure for chart
+            temp_scan = {
+                'target': target,
+                'timestamp': datetime.now().isoformat(),
+                'vulnerabilities': all_vulns
+            }
+            self.update_chart([temp_scan])
 
     def update_chart(self, recent_scans):
         """Update chart with vulnerability distribution"""
@@ -4793,6 +4976,7 @@ class UltraProfessionalSecuritySuite:
         self.web_progress_var.set(progress)
         self.web_status_label.config(text=message)
 
+    # MODIFIED: Now also updates dashboard with web results
     def _display_web_results(self, report_text, results):
         """Display web scan results"""
         self.start_web_btn.config(state=tk.NORMAL, text="🌐 START WEB SECURITY SCAN")
@@ -4805,6 +4989,10 @@ class UltraProfessionalSecuritySuite:
         # Update status
         score = results['analysis'].get('overall_security_score', 0)
         self.web_status_label.config(text=f"Scan complete! Security score: {score}/100")
+
+        # Update dashboard
+        if self.dashboard:
+            self.dashboard.update_web_summary(results)
 
         # Show notification
         messagebox.showinfo("Web Security Scan Complete",
@@ -4870,7 +5058,7 @@ class UltraProfessionalSecuritySuite:
                             "You can enter single targets, multiple targets, or IP ranges for scanning.")
 
     def setup_reports_tab(self):
-        """Setup reports tab"""
+        """Setup reports tab with PDF export"""
         reports_tab = ttk.Frame(self.notebook, style="Custom.TFrame")
         self.notebook.add(reports_tab, text="Reports")
 
@@ -4902,6 +5090,15 @@ class UltraProfessionalSecuritySuite:
                             cursor="hand2")
         gen_btn.pack(pady=20)
 
+        # MODIFIED: Added PDF export button
+        pdf_btn = tk.Button(content_frame, text="📄 Export as PDF",
+                            command=self.export_report_pdf,
+                            bg=self.colors.SECONDARY, fg=self.colors.TEXT_PRIMARY,
+                            font=("Segoe UI", 12, "bold"),
+                            relief=tk.FLAT, padx=30, pady=10,
+                            cursor="hand2")
+        pdf_btn.pack(pady=10)
+
         self.report_text = scrolledtext.ScrolledText(content_frame,
                                                      height=20,
                                                      font=("Consolas", 10),
@@ -4910,6 +5107,207 @@ class UltraProfessionalSecuritySuite:
                                                      insertbackground=self.colors.TEXT_PRIMARY)
         self.report_text.pack(fill=tk.BOTH, expand=True, pady=10)
         self.report_text.insert(tk.END, "Report generator ready.\nClick the button above to generate a report.")
+
+    # MODIFIED: New method to export PDF report
+    def export_report_pdf(self):
+        """Export comprehensive report as PDF"""
+        if not REPORTLAB_AVAILABLE:
+            messagebox.showerror("Missing Library",
+                "ReportLab is not installed. Please install it with:\npip install reportlab")
+            return
+
+        filename = filedialog.asksaveasfilename(
+            defaultextension=".pdf",
+            filetypes=[("PDF files", "*.pdf")],
+            initialfile=f"security_report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.pdf"
+        )
+        if not filename:
+            return
+
+        try:
+            doc = SimpleDocTemplate(filename, pagesize=letter)
+            styles = getSampleStyleSheet()
+            story = []
+
+            # Title
+            title = Paragraph("ULTRA-PRO SECURITY SUITE - COMPREHENSIVE REPORT", styles['Title'])
+            story.append(title)
+            story.append(Spacer(1, 0.2*inch))
+
+            # Date and system info
+            info_text = f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}<br/>"
+            info_text += f"System: {platform.node()} - {platform.platform()}<br/>"
+            info_text += f"Python: {platform.python_version()}"
+            info_para = Paragraph(info_text, styles['Normal'])
+            story.append(info_para)
+            story.append(Spacer(1, 0.2*inch))
+
+            # Local system scan results
+            if hasattr(self.scanner, 'scan_results') and self.scanner.scan_results:
+                story.append(Paragraph("LOCAL SYSTEM SCAN RESULTS", styles['Heading2']))
+                data = self.scanner.scan_results
+                score = data.get('security_score', 'N/A')
+                risk = data.get('risk_level', 'Unknown')
+                vuln_count = len(data.get('vulnerabilities', []))
+                story.append(Paragraph(f"Security Score: {score}", styles['Normal']))
+                story.append(Paragraph(f"Risk Level: {risk}", styles['Normal']))
+                story.append(Paragraph(f"Vulnerabilities Found: {vuln_count}", styles['Normal']))
+                story.append(Spacer(1, 0.1*inch))
+
+                if vuln_count > 0:
+                    story.append(Paragraph("Vulnerability Details:", styles['Heading3']))
+                    vuln_data = [["Severity", "Name", "Description", "Remediation"]]
+                    for v in data.get('vulnerabilities', []):
+                        vuln_data.append([
+                            v.get('severity', 'Unknown'),
+                            v.get('name', 'Unknown'),
+                            v.get('description', ''),
+                            v.get('mitigation', 'No remediation provided')
+                        ])
+                    table = Table(vuln_data, colWidths=[0.8*inch, 2*inch, 3*inch, 2*inch])
+                    table.setStyle(TableStyle([
+                        ('BACKGROUND', (0,0), (-1,0), colors.grey),
+                        ('TEXTCOLOR', (0,0), (-1,0), colors.whitesmoke),
+                        ('ALIGN', (0,0), (-1,-1), 'LEFT'),
+                        ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),
+                        ('FONTSIZE', (0,0), (-1,0), 10),
+                        ('BOTTOMPADDING', (0,0), (-1,0), 12),
+                        ('BACKGROUND', (0,1), (-1,-1), colors.beige),
+                        ('GRID', (0,0), (-1,-1), 1, colors.black)
+                    ]))
+                    story.append(table)
+                story.append(Spacer(1, 0.2*inch))
+
+            # Compliance results
+            if hasattr(self.scanner, 'compliance_results') and self.scanner.compliance_results:
+                comp = self.scanner.compliance_results
+                story.append(Paragraph("COMPLIANCE CHECK RESULTS", styles['Heading2']))
+                story.append(Paragraph(f"Compliance Score: {comp.get('compliance_score', 'N/A')}%", styles['Normal']))
+                story.append(Paragraph(f"Passed: {comp.get('passed', 0)} checks", styles['Normal']))
+                story.append(Paragraph(f"Failed: {comp.get('failed', 0)} checks", styles['Normal']))
+                story.append(Paragraph(f"Warnings: {comp.get('warnings', 0)} checks", styles['Normal']))
+                story.append(Spacer(1, 0.1*inch))
+
+                if comp.get('compliance_checks'):
+                    comp_data = [["Check", "Standard", "Status", "Remediation"]]
+                    for c in comp['compliance_checks']:
+                        comp_data.append([
+                            c['name'],
+                            c.get('standard', 'N/A'),
+                            c['status'],
+                            c.get('remediation', 'N/A')
+                        ])
+                    table = Table(comp_data, colWidths=[2*inch, 1.2*inch, 0.8*inch, 2.5*inch])
+                    table.setStyle(TableStyle([
+                        ('BACKGROUND', (0,0), (-1,0), colors.grey),
+                        ('TEXTCOLOR', (0,0), (-1,0), colors.whitesmoke),
+                        ('ALIGN', (0,0), (-1,-1), 'LEFT'),
+                        ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),
+                        ('FONTSIZE', (0,0), (-1,0), 10),
+                        ('BOTTOMPADDING', (0,0), (-1,0), 12),
+                        ('BACKGROUND', (0,1), (-1,-1), colors.beige),
+                        ('GRID', (0,0), (-1,-1), 1, colors.black)
+                    ]))
+                    story.append(table)
+                story.append(Spacer(1, 0.2*inch))
+
+            # Cleanup analysis
+            if hasattr(self.scanner, 'cleanup_results') and self.scanner.cleanup_results:
+                clean = self.scanner.cleanup_results
+                story.append(Paragraph("CLEANUP ANALYSIS RESULTS", styles['Heading2']))
+                story.append(Paragraph(f"Reclaimable Space: {clean.get('total_size_gb', 0):.1f} GB", styles['Normal']))
+                story.append(Paragraph(f"Items Found: {clean.get('items_found', 0)}", styles['Normal']))
+                story.append(Spacer(1, 0.1*inch))
+
+                if clean.get('cleanup_items'):
+                    clean_data = [["Category", "Description", "Size (GB)", "Recommendation"]]
+                    for item in clean['cleanup_items']:
+                        clean_data.append([
+                            item.get('category', ''),
+                            item.get('description', ''),
+                            str(item.get('size_gb', 0)),
+                            item.get('recommendation', '')
+                        ])
+                    table = Table(clean_data, colWidths=[1.5*inch, 2.5*inch, 0.8*inch, 2.2*inch])
+                    table.setStyle(TableStyle([
+                        ('BACKGROUND', (0,0), (-1,0), colors.grey),
+                        ('TEXTCOLOR', (0,0), (-1,0), colors.whitesmoke),
+                        ('ALIGN', (0,0), (-1,-1), 'LEFT'),
+                        ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),
+                        ('FONTSIZE', (0,0), (-1,0), 10),
+                        ('BOTTOMPADDING', (0,0), (-1,0), 12),
+                        ('BACKGROUND', (0,1), (-1,-1), colors.beige),
+                        ('GRID', (0,0), (-1,-1), 1, colors.black)
+                    ]))
+                    story.append(table)
+                story.append(Spacer(1, 0.2*inch))
+
+            # Network scan results
+            if hasattr(self.network_scanner, 'scan_results') and self.network_scanner.scan_results:
+                story.append(Paragraph("NETWORK SCAN RESULTS", styles['Heading2']))
+                stats = self.network_scanner.get_statistics()
+                story.append(Paragraph(f"Targets Scanned: {stats.get('total_scans', 0)}", styles['Normal']))
+                story.append(Paragraph(f"Total Vulnerabilities Found: {stats.get('total_vulnerabilities', 0)}", styles['Normal']))
+                story.append(Paragraph(f"Total Open Ports Found: {stats.get('total_ports', 0)}", styles['Normal']))
+                story.append(Spacer(1, 0.1*inch))
+
+                # Collect all vulnerabilities from network scans
+                net_vulns = []
+                for scan in stats.get('recent_scans', []):
+                    target = scan.get('target', 'Unknown')
+                    for vuln in scan.get('vulnerabilities', []):
+                        net_vulns.append({
+                            'target': target,
+                            'severity': vuln.get('severity', 'Unknown'),
+                            'name': vuln.get('name', 'Unknown'),
+                            'description': vuln.get('description', ''),
+                            'remediation': vuln.get('remediation', 'No remediation provided')
+                        })
+                if net_vulns:
+                    story.append(Paragraph("Network Vulnerabilities:", styles['Heading3']))
+                    vuln_data = [["Severity", "Target", "Vulnerability", "Description", "Remediation"]]
+                    for v in net_vulns:
+                        vuln_data.append([
+                            v['severity'],
+                            v['target'],
+                            v['name'],
+                            v['description'],
+                            v['remediation']
+                        ])
+                    table = Table(vuln_data, colWidths=[0.8*inch, 1.2*inch, 1.5*inch, 2.5*inch, 2*inch])
+                    table.setStyle(TableStyle([
+                        ('BACKGROUND', (0,0), (-1,0), colors.grey),
+                        ('TEXTCOLOR', (0,0), (-1,0), colors.whitesmoke),
+                        ('ALIGN', (0,0), (-1,-1), 'LEFT'),
+                        ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),
+                        ('FONTSIZE', (0,0), (-1,0), 9),
+                        ('BOTTOMPADDING', (0,0), (-1,0), 12),
+                        ('BACKGROUND', (0,1), (-1,-1), colors.beige),
+                        ('GRID', (0,0), (-1,-1), 1, colors.black)
+                    ]))
+                    story.append(table)
+                story.append(Spacer(1, 0.2*inch))
+
+            # Recommendations
+            story.append(Paragraph("RECOMMENDATIONS", styles['Heading2']))
+            recommendations = [
+                "1. Regularly update your operating system and applications",
+                "2. Use strong, unique passwords for all accounts",
+                "3. Enable firewall and antivirus protection",
+                "4. Regular security audits and vulnerability scans",
+                "5. Implement network segmentation and access controls"
+            ]
+            for rec in recommendations:
+                story.append(Paragraph(rec, styles['Normal']))
+
+            # Build PDF
+            doc.build(story)
+            messagebox.showinfo("PDF Export Successful", f"PDF report saved to:\n{filename}")
+            self.update_status("PDF report generated")
+
+        except Exception as e:
+            messagebox.showerror("PDF Export Failed", f"Error generating PDF: {str(e)}")
+            self.update_status("PDF export failed")
 
     def generate_comprehensive_report(self):
         """Generate comprehensive report"""
@@ -5356,7 +5754,7 @@ Examples:
 def check_dependencies():
     """Check and install required dependencies"""
     required = ['psutil', 'requests', 'cryptography']
-    optional = ['nmap', 'whois', 'dnspython', 'tabulate', 'pillow']
+    optional = ['nmap', 'whois', 'dnspython', 'tabulate', 'pillow', 'reportlab']
 
     print("Checking dependencies...")
 
@@ -5417,6 +5815,7 @@ def main():
     print("3. 🧹 CLEANUP SCAN - System optimization analysis")
     print("4. 🌐 NETWORK SCAN - Complete network scanning with IP range support")
     print("5. 🖥️ CLI MODE - Web security scanner command-line interface")
+    print("6. 📄 PDF REPORTS - Generate detailed PDF reports")
     print("=" * 60)
     print("\nUsage:")
     print("• No arguments: Launch GUI")

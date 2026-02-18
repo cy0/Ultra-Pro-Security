@@ -1,4 +1,5 @@
-('C:\\Users\\Clement Mensah\\PyCharmMiscProject\\build\\internal\\PYZ-00.pyz',
+('C:\\Users\\Clement '
+ 'Mensah\\security_internal\\Ultra-Pro-Security\\build\\internal\\PYZ-00.pyz',
  [('PIL',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\PIL\\__init__.py',
@@ -334,6 +335,10 @@
   ('_ios_support',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_ios_support.py',
+   'PYMODULE'),
+  ('_markupbase',
+   'C:\\Users\\Clement '
+   'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_markupbase.py',
    'PYMODULE'),
   ('_opcode_metadata',
    'C:\\Users\\Clement '
@@ -1111,10 +1116,6 @@
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dateutil\\tz\\win.py',
    'PYMODULE'),
-  ('dateutil.utils',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dateutil\\utils.py',
-   'PYMODULE'),
   ('dateutil.zoneinfo',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dateutil\\zoneinfo\\__init__.py',
@@ -1130,546 +1131,6 @@
   ('dis',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\dis.py',
-   'PYMODULE'),
-  ('dns',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\__init__.py',
-   'PYMODULE'),
-  ('dns._asyncbackend',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_asyncbackend.py',
-   'PYMODULE'),
-  ('dns._asyncio_backend',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_asyncio_backend.py',
-   'PYMODULE'),
-  ('dns._ddr',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_ddr.py',
-   'PYMODULE'),
-  ('dns._features',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_features.py',
-   'PYMODULE'),
-  ('dns._immutable_ctx',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_immutable_ctx.py',
-   'PYMODULE'),
-  ('dns._no_ssl',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_no_ssl.py',
-   'PYMODULE'),
-  ('dns._tls_util',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_tls_util.py',
-   'PYMODULE'),
-  ('dns._trio_backend',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\_trio_backend.py',
-   'PYMODULE'),
-  ('dns.asyncbackend',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\asyncbackend.py',
-   'PYMODULE'),
-  ('dns.asyncquery',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\asyncquery.py',
-   'PYMODULE'),
-  ('dns.asyncresolver',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\asyncresolver.py',
-   'PYMODULE'),
-  ('dns.dnssectypes',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\dnssectypes.py',
-   'PYMODULE'),
-  ('dns.edns',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\edns.py',
-   'PYMODULE'),
-  ('dns.entropy',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\entropy.py',
-   'PYMODULE'),
-  ('dns.enum',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\enum.py',
-   'PYMODULE'),
-  ('dns.exception',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\exception.py',
-   'PYMODULE'),
-  ('dns.flags',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\flags.py',
-   'PYMODULE'),
-  ('dns.grange',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\grange.py',
-   'PYMODULE'),
-  ('dns.immutable',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\immutable.py',
-   'PYMODULE'),
-  ('dns.inet',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\inet.py',
-   'PYMODULE'),
-  ('dns.ipv4',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\ipv4.py',
-   'PYMODULE'),
-  ('dns.ipv6',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\ipv6.py',
-   'PYMODULE'),
-  ('dns.message',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\message.py',
-   'PYMODULE'),
-  ('dns.name',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\name.py',
-   'PYMODULE'),
-  ('dns.nameserver',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\nameserver.py',
-   'PYMODULE'),
-  ('dns.node',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\node.py',
-   'PYMODULE'),
-  ('dns.opcode',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\opcode.py',
-   'PYMODULE'),
-  ('dns.query',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\query.py',
-   'PYMODULE'),
-  ('dns.quic',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\quic\\__init__.py',
-   'PYMODULE'),
-  ('dns.quic._asyncio',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\quic\\_asyncio.py',
-   'PYMODULE'),
-  ('dns.quic._common',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\quic\\_common.py',
-   'PYMODULE'),
-  ('dns.quic._sync',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\quic\\_sync.py',
-   'PYMODULE'),
-  ('dns.quic._trio',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\quic\\_trio.py',
-   'PYMODULE'),
-  ('dns.rcode',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rcode.py',
-   'PYMODULE'),
-  ('dns.rdata',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdata.py',
-   'PYMODULE'),
-  ('dns.rdataclass',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdataclass.py',
-   'PYMODULE'),
-  ('dns.rdataset',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdataset.py',
-   'PYMODULE'),
-  ('dns.rdatatype',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdatatype.py',
-   'PYMODULE'),
-  ('dns.rdtypes',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\__init__.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\__init__.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.AFSDB',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\AFSDB.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.AMTRELAY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\AMTRELAY.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.AVC',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\AVC.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.CAA',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\CAA.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.CDNSKEY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\CDNSKEY.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.CDS',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\CDS.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.CERT',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\CERT.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.CNAME',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\CNAME.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.CSYNC',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\CSYNC.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.DLV',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\DLV.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.DNAME',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\DNAME.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.DNSKEY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\DNSKEY.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.DS',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\DS.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.DSYNC',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\DSYNC.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.EUI48',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\EUI48.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.EUI64',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\EUI64.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.GPOS',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\GPOS.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.HINFO',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\HINFO.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.HIP',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\HIP.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.ISDN',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\ISDN.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.L32',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\L32.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.L64',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\L64.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.LOC',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\LOC.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.LP',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\LP.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.MX',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\MX.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.NID',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\NID.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.NINFO',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\NINFO.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.NS',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\NS.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.NSEC',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\NSEC.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.NSEC3',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\NSEC3.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.NSEC3PARAM',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\NSEC3PARAM.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.OPENPGPKEY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\OPENPGPKEY.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.OPT',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\OPT.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.PTR',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\PTR.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.RESINFO',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\RESINFO.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.RP',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\RP.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.RRSIG',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\RRSIG.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.RT',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\RT.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.SMIMEA',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\SMIMEA.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.SOA',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\SOA.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.SPF',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\SPF.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.SSHFP',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\SSHFP.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.TKEY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\TKEY.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.TLSA',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\TLSA.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.TSIG',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\TSIG.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.TXT',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\TXT.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.URI',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\URI.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.WALLET',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\WALLET.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.X25',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\X25.py',
-   'PYMODULE'),
-  ('dns.rdtypes.ANY.ZONEMD',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\ANY\\ZONEMD.py',
-   'PYMODULE'),
-  ('dns.rdtypes.CH',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\CH\\__init__.py',
-   'PYMODULE'),
-  ('dns.rdtypes.CH.A',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\CH\\A.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\__init__.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.A',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\A.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.AAAA',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\AAAA.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.APL',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\APL.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.DHCID',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\DHCID.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.HTTPS',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\HTTPS.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.IPSECKEY',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\IPSECKEY.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.KX',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\KX.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.NAPTR',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\NAPTR.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.NSAP',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\NSAP.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.NSAP_PTR',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\NSAP_PTR.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.PX',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\PX.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.SRV',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\SRV.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.SVCB',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\SVCB.py',
-   'PYMODULE'),
-  ('dns.rdtypes.IN.WKS',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\IN\\WKS.py',
-   'PYMODULE'),
-  ('dns.rdtypes.dnskeybase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\dnskeybase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.dsbase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\dsbase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.euibase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\euibase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.mxbase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\mxbase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.nsbase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\nsbase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.svcbbase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\svcbbase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.tlsabase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\tlsabase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.txtbase',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\txtbase.py',
-   'PYMODULE'),
-  ('dns.rdtypes.util',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rdtypes\\util.py',
-   'PYMODULE'),
-  ('dns.renderer',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\renderer.py',
-   'PYMODULE'),
-  ('dns.resolver',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\resolver.py',
-   'PYMODULE'),
-  ('dns.reversename',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\reversename.py',
-   'PYMODULE'),
-  ('dns.rrset',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\rrset.py',
-   'PYMODULE'),
-  ('dns.serial',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\serial.py',
-   'PYMODULE'),
-  ('dns.set',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\set.py',
-   'PYMODULE'),
-  ('dns.tokenizer',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\tokenizer.py',
-   'PYMODULE'),
-  ('dns.transaction',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\transaction.py',
-   'PYMODULE'),
-  ('dns.tsig',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\tsig.py',
-   'PYMODULE'),
-  ('dns.ttl',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\ttl.py',
-   'PYMODULE'),
-  ('dns.update',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\update.py',
-   'PYMODULE'),
-  ('dns.version',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\version.py',
-   'PYMODULE'),
-  ('dns.win32util',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\win32util.py',
-   'PYMODULE'),
-  ('dns.wire',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\wire.py',
-   'PYMODULE'),
-  ('dns.xfr',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\xfr.py',
-   'PYMODULE'),
-  ('dns.zone',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\zone.py',
-   'PYMODULE'),
-  ('dns.zonefile',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\zonefile.py',
-   'PYMODULE'),
-  ('dns.zonetypes',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\dns\\zonetypes.py',
    'PYMODULE'),
   ('doctest',
    'C:\\Users\\Clement '
@@ -1803,6 +1264,10 @@
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\html\\entities.py',
    'PYMODULE'),
+  ('html.parser',
+   'C:\\Users\\Clement '
+   'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\html\\parser.py',
+   'PYMODULE'),
   ('http',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\http\\__init__.py',
@@ -1934,50 +1399,6 @@
   ('importlib.util',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\util.py',
-   'PYMODULE'),
-  ('importlib_resources',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\__init__.py',
-   'PYMODULE'),
-  ('importlib_resources._adapters',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\_adapters.py',
-   'PYMODULE'),
-  ('importlib_resources._common',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\_common.py',
-   'PYMODULE'),
-  ('importlib_resources._functional',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\_functional.py',
-   'PYMODULE'),
-  ('importlib_resources._itertools',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\_itertools.py',
-   'PYMODULE'),
-  ('importlib_resources.abc',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\abc.py',
-   'PYMODULE'),
-  ('importlib_resources.compat',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\compat\\__init__.py',
-   'PYMODULE'),
-  ('importlib_resources.compat.py39',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\compat\\py39.py',
-   'PYMODULE'),
-  ('importlib_resources.future',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\future\\__init__.py',
-   'PYMODULE'),
-  ('importlib_resources.future.adapters',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\future\\adapters.py',
-   'PYMODULE'),
-  ('importlib_resources.readers',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\importlib_resources\\readers.py',
    'PYMODULE'),
   ('inspect',
    'C:\\Users\\Clement '
@@ -2531,14 +1952,6 @@
   ('netrc',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\netrc.py',
-   'PYMODULE'),
-  ('nmap',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\nmap\\__init__.py',
-   'PYMODULE'),
-  ('nmap.nmap',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\nmap\\nmap.py',
    'PYMODULE'),
   ('numbers',
    'C:\\Users\\Clement '
@@ -3111,10 +2524,6 @@
   ('opcode',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\opcode.py',
-   'PYMODULE'),
-  ('optparse',
-   'C:\\Users\\Clement '
-   'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\optparse.py',
    'PYMODULE'),
   ('packaging',
    'C:\\Users\\Clement '
@@ -4488,6 +3897,394 @@
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\random.py',
    'PYMODULE'),
+  ('reportlab',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.areas',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\areas.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.legends',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\legends.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.piecharts',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\piecharts.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.textlabels',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\textlabels.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.utils',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\utils.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.utils3d',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\utils3d.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderPDF',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderPDF.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderPM',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderPM.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderPS',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderPS.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderSVG',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderSVG.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderbase',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderbase.py',
+   'PYMODULE'),
+  ('reportlab.graphics.shapes',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\shapes.py',
+   'PYMODULE'),
+  ('reportlab.graphics.testshapes',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\testshapes.py',
+   'PYMODULE'),
+  ('reportlab.graphics.transform',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\transform.py',
+   'PYMODULE'),
+  ('reportlab.graphics.utils',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\utils.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgetbase',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgetbase.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets.flags',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\flags.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets.markers',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\markers.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets.signsandsymbols',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\signsandsymbols.py',
+   'PYMODULE'),
+  ('reportlab.lib',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.lib.PyFontify',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\PyFontify.py',
+   'PYMODULE'),
+  ('reportlab.lib.abag',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\abag.py',
+   'PYMODULE'),
+  ('reportlab.lib.arciv',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\arciv.py',
+   'PYMODULE'),
+  ('reportlab.lib.attrmap',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\attrmap.py',
+   'PYMODULE'),
+  ('reportlab.lib.boxstuff',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\boxstuff.py',
+   'PYMODULE'),
+  ('reportlab.lib.colors',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\colors.py',
+   'PYMODULE'),
+  ('reportlab.lib.corp',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\corp.py',
+   'PYMODULE'),
+  ('reportlab.lib.enums',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\enums.py',
+   'PYMODULE'),
+  ('reportlab.lib.fonts',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\fonts.py',
+   'PYMODULE'),
+  ('reportlab.lib.formatters',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\formatters.py',
+   'PYMODULE'),
+  ('reportlab.lib.geomutils',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\geomutils.py',
+   'PYMODULE'),
+  ('reportlab.lib.logger',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\logger.py',
+   'PYMODULE'),
+  ('reportlab.lib.normalDate',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\normalDate.py',
+   'PYMODULE'),
+  ('reportlab.lib.pagesizes',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\pagesizes.py',
+   'PYMODULE'),
+  ('reportlab.lib.pdfencrypt',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\pdfencrypt.py',
+   'PYMODULE'),
+  ('reportlab.lib.randomtext',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\randomtext.py',
+   'PYMODULE'),
+  ('reportlab.lib.rl_accel',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_accel.py',
+   'PYMODULE'),
+  ('reportlab.lib.rl_safe_eval',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py',
+   'PYMODULE'),
+  ('reportlab.lib.rltempfile',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\rltempfile.py',
+   'PYMODULE'),
+  ('reportlab.lib.rparsexml',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\rparsexml.py',
+   'PYMODULE'),
+  ('reportlab.lib.sequencer',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\sequencer.py',
+   'PYMODULE'),
+  ('reportlab.lib.styles',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\styles.py',
+   'PYMODULE'),
+  ('reportlab.lib.textsplit',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\textsplit.py',
+   'PYMODULE'),
+  ('reportlab.lib.units',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\units.py',
+   'PYMODULE'),
+  ('reportlab.lib.utils',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\utils.py',
+   'PYMODULE'),
+  ('reportlab.lib.validators',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\lib\\validators.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_macexpert',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_macexpert.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_macroman',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_macroman.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_pdfdoc',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_pdfdoc.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_standard',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_standard.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_symbol',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_symbol.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_winansi',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_winansi.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_zapfdingbats',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_zapfdingbats.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courier',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courier.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courierbold',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courierbold.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courierboldoblique',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courierboldoblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courieroblique',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courieroblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helvetica',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helvetica.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helveticabold',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helveticabold.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helveticaboldoblique',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helveticaboldoblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helveticaoblique',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helveticaoblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_symbol',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_symbol.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesbold',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesbold.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesbolditalic',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesbolditalic.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesitalic',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesitalic.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesroman',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesroman.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_zapfdingbats',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_zapfdingbats.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._glyphlist',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_glyphlist.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.acroform',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\acroform.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.pdfdoc',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\pdfdoc.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.pdfmetrics',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\pdfmetrics.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.pdfutils',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\pdfutils.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.rl_codecs',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\rl_codecs.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.ttfonts',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\ttfonts.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.canvas',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\canvas.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.pathobject',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\pathobject.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.pdfgeom',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\pdfgeom.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.pdfimages',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\pdfimages.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.textobject',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\textobject.py',
+   'PYMODULE'),
+  ('reportlab.platypus',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.platypus.doctemplate',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\doctemplate.py',
+   'PYMODULE'),
+  ('reportlab.platypus.flowables',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\flowables.py',
+   'PYMODULE'),
+  ('reportlab.platypus.frames',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\frames.py',
+   'PYMODULE'),
+  ('reportlab.platypus.multicol',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\multicol.py',
+   'PYMODULE'),
+  ('reportlab.platypus.paragraph',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\paragraph.py',
+   'PYMODULE'),
+  ('reportlab.platypus.paraparser',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\paraparser.py',
+   'PYMODULE'),
+  ('reportlab.platypus.tables',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\tables.py',
+   'PYMODULE'),
+  ('reportlab.platypus.xpreformatted',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\platypus\\xpreformatted.py',
+   'PYMODULE'),
+  ('reportlab.rl_config',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\rl_config.py',
+   'PYMODULE'),
+  ('reportlab.rl_settings',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\reportlab\\rl_settings.py',
+   'PYMODULE'),
   ('requests',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\requests\\__init__.py',
@@ -4807,6 +4604,10 @@
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata\\_text.py',
    'PYMODULE'),
+  ('setuptools._vendor.importlib_metadata._typing',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata\\_typing.py',
+   'PYMODULE'),
   ('setuptools._vendor.importlib_metadata.compat',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata\\compat\\__init__.py',
@@ -4822,7 +4623,7 @@
   ('setuptools._vendor.jaraco', '-', 'PYMODULE'),
   ('setuptools._vendor.jaraco.context',
    'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\context.py',
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\context\\__init__.py',
    'PYMODULE'),
   ('setuptools._vendor.jaraco.functools',
    'C:\\Users\\Clement '
@@ -4916,93 +4717,9 @@
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\__init__.py',
    'PYMODULE'),
-  ('setuptools._vendor.wheel.cli',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\cli\\__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.convert',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\cli\\convert.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.pack',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\cli\\pack.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.tags',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\cli\\tags.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.cli.unpack',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\cli\\unpack.py',
-   'PYMODULE'),
   ('setuptools._vendor.wheel.macosx_libfile',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\macosx_libfile.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.metadata',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\metadata.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.util',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\util.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\__init__.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._elffile',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\_elffile.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._manylinux',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\_manylinux.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._musllinux',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\_musllinux.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._parser',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\_parser.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._structures',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\_structures.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging._tokenizer',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\_tokenizer.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.markers',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\markers.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.requirements',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\requirements.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.specifiers',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\specifiers.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.tags',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\tags.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.utils',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\utils.py',
-   'PYMODULE'),
-  ('setuptools._vendor.wheel.vendored.packaging.version',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\wheel\\vendored\\packaging\\version.py',
    'PYMODULE'),
   ('setuptools._vendor.wheel.wheelfile',
    'C:\\Users\\Clement '
@@ -5012,13 +4729,25 @@
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\zipp\\__init__.py',
    'PYMODULE'),
+  ('setuptools._vendor.zipp._functools',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\zipp\\_functools.py',
+   'PYMODULE'),
   ('setuptools._vendor.zipp.compat',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\zipp\\compat\\__init__.py',
    'PYMODULE'),
+  ('setuptools._vendor.zipp.compat.overlay',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\zipp\\compat\\overlay.py',
+   'PYMODULE'),
   ('setuptools._vendor.zipp.compat.py310',
    'C:\\Users\\Clement '
    'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\zipp\\compat\\py310.py',
+   'PYMODULE'),
+  ('setuptools._vendor.zipp.compat.py313',
+   'C:\\Users\\Clement '
+   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\zipp\\compat\\py313.py',
    'PYMODULE'),
   ('setuptools._vendor.zipp.glob',
    'C:\\Users\\Clement '
@@ -5348,10 +5077,6 @@
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\typing.py',
    'PYMODULE'),
-  ('typing_extensions',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\typing_extensions.py',
-   'PYMODULE'),
   ('unittest',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\unittest\\__init__.py',
@@ -5571,26 +5296,6 @@
   ('webbrowser',
    'C:\\Users\\Clement '
    'Mensah\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\webbrowser.py',
-   'PYMODULE'),
-  ('whois',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\whois\\__init__.py',
-   'PYMODULE'),
-  ('whois.exceptions',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\whois\\exceptions.py',
-   'PYMODULE'),
-  ('whois.parser',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\whois\\parser.py',
-   'PYMODULE'),
-  ('whois.time_zones',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\whois\\time_zones.py',
-   'PYMODULE'),
-  ('whois.whois',
-   'C:\\Users\\Clement '
-   'Mensah\\PyCharmMiscProject\\.venv\\Lib\\site-packages\\whois\\whois.py',
    'PYMODULE'),
   ('xml',
    'C:\\Users\\Clement '
